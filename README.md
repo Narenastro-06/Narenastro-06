@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Narendranath 👋
 
-<!--
-**Narenastro-06/Narenastro-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Mechanical Engineering undergraduate at **PSNA College of Engineering and Technology, India**. I'm interested in Aerospace Engineering and Mechanical Engineering, and enjoy exploring different areas through coursework, research, and hands-on projects. I use this space to document what I'm learning, share projects, and track my progress.
 
-Here are some ideas to get you started:
+### Currently learning
+- ANSYS Workbench
+- Python for engineering applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools & Software
+- CATIA V5
+- ANSYS Workbench
+- Visual Studio Code
+
+### Areas of interest
+- Aerospace Engineering
+- Structural Mechanics
+- Computational Engineering
+
+### Connect with me
+- [LinkedIn](https://www.linkedin.com/in/narendranath06/)
